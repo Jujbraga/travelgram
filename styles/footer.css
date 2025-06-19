@@ -1,0 +1,14 @@
+footer {
+  display: flex;
+  padding-block: 24px;
+  font: var(--text-md)
+}
+
+footer span:nth-child(1) {
+  margin-right: auto;
+}
+
+footer ul {
+  display: flex;
+    gap: 24px;
+}
