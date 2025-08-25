@@ -21,6 +21,15 @@ nav ul li:last-child img {
   border-radius: 50%;
 }
 
+nav ul li:nth-child(2),
+nav ul li:nth-child(3) {
+  display: none;
+
+  @media (width >= 50em) {
+    display: inline;
+  }
+}
+
 #search:hover {
   filter: invert(63%) sepia(89%) saturate(3048%) hue-rotate(325deg) brightness(91%) contrast(107%);
 }
